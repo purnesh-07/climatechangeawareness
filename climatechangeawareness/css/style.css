@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0a0a0f;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND BLUR LIGHTS */
+.bg-blur, .bg-blur2 {
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+.bg-blur {
+  background: #ff3cac;
+  top: 10%;
+  left: 10%;
+}
+
+.bg-blur2 {
+  background: #784ba0;
+  bottom: 10%;
+  right: 10%;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg,#ff7a18,#ff3cac,#784ba0);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-text p {
+  margin: 20px 0;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.primary {
+  background: linear-gradient(90deg,#ff7a18,#ff3cac);
+}
+
+.outline {
+  border: 1px solid white;
+}
+
+/* HERO CARD */
+.hero-card {
+  padding: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px;
+}
